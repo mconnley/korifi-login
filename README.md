@@ -1,6 +1,8 @@
 # korifi-login
 A bash script to quickly create a login for Korifi
 
+v1.0.0
+
 Usage: korifi-login.sh username keySize expirationDays clusterName
 
 Parameters:
